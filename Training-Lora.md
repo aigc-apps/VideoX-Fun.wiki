@@ -8,7 +8,7 @@
 
 数据集中已经提供了标注信息。我们可以将其放置在datasets目录下，如下图所示。
 
-![image](https://github.com/user-attachments/assets/e713dccd-5b11-4806-9ddd-66a6330d85ba)
+![image](https://github.com/user-attachments/assets/869e29b4-0b09-4d5f-bcce-85a63d1ed6f6)
 
 在这里我们即可使用**相对路径也可以使用绝对路径**，为了不同机器的使用方便，这里我使用了相对路径。
 
@@ -49,13 +49,13 @@ video_sample_n_frames设置为1，因为是图片数据集
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/c78db608bc62401d8e937e1db5fcb393.png)
 
 ## 训练结果预测
-我们首先将训练好的Lora移动到指定的文件夹。
+我们首先根据自己的需要训练一定步数。然后将训练好的Lora移动到指定的文件夹。
 
-![](https://img-blog.csdnimg.cn/direct/98449c274de74bf29b287b907129f0a9.png)
+![image](https://github.com/user-attachments/assets/75a973e4-83d4-4352-a7da-800db021d482)
 
 然后python app.py启动webui，在页面上进行选择。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/af1c5e85f35c47ce98cd294d84ab282a.png)
+![image](https://github.com/user-attachments/assets/de412fb7-651a-454a-9cca-857daa38461f)
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/direct/3352b0c14f45459fb35156fb32ebd51d.png)
 
